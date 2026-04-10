@@ -3,7 +3,7 @@
 This is a UI/UX prototype of a food recommendation application that suggests nearby places based on the user's current location, designed using Figma.
 
 ## 🔗 Prototype Link
-(https://www.figma.com/design/tQvoii2q2fFvf47XuI7ZuW/Cobaa?node-id=14-2&m=dev&t=h7jsaIYxEXQkbBWG-1)
+(https://www.figma.com/design/OueiUScxtveTLtF4i3aypB/pinterest-inspired-app-ui?node-id=0-1&m=dev&t=PtV9pEmeeBmhF1TN-1)
 
 ## 📌 Features
 - Detect user current location
